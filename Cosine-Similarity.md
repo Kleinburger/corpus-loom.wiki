@@ -1,4 +1,3 @@
-# Cosine Similarity — Preview‑Safe Guide
 
 ## What it measures
 **Cosine similarity** measures how similar two vectors are by the angle between them.  
